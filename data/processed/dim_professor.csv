@@ -1,0 +1,35 @@
+professor_id,nome_professor,email_professor,materia_principal,materias_ensina,data_contratacao,status_professor,unidade_base,carga_horaria_semanal,observacoes,nome_norm,materia_std,status_professor_std
+P001,Rafaela Moura Costa,rafaela.costa573@cursoficticio.com.br,Matemática,Matemática; História,2019-04-02,Ativo,Sul,10.0,coordena simulados,rafaela moura costa,Matemática,Ativo
+P002,Lucas Gomes Melo,lucas.melo323@cursoficticio.com.br,Matemática,Matemática; História,2024-04-12,Ativo,Sul,30.0,atua também online,lucas gomes melo,Matemática,Ativo
+P003,Victor Rodrigues Melo,victor.melo166@cursoficticio.com.br,Matematica,Matemática,2024-07-18,Ativo,Centro,20.0,,victor rodrigues melo,Matemática,Ativo
+P004,Diego Rocha Lima,diego.lima242@cursoficticio.com.br,Mat.,Matemática,2015-08-26,Ativo,Sul,10.0,substituto eventual,diego rocha lima,Matemática,Ativo
+P005,Gabriela Pereira Cardoso,gabriela.cardoso184@cursoficticio.com.br,Física,Física; Português,2019-02-28,Ativo,Online,40.0,,gabriela pereira cardoso,Física,Ativo
+P006,Luísa Moreira Barbosa,luisa.barbosa82@cursoficticio.com.br,Física,Física; Matemática; GEOGRAFIA,2016/12/04,Ativo,Online,12.0,,luísa moreira barbosa,Física,Ativo
+P007,Karina Moreira Ferreira,karina.ferreira328@cursoficticio.com.br,Física,Física; História; Sociologia,2024-09-18,Ativo,Online,20.0,,karina moreira ferreira,Física,Ativo
+P008,GABRIELA LIMA PEREIRA,,Química,Química; BIOLOGIA; Sociologia,2019-04-18,Ativo,Online,10.0,coordena simulados,gabriela lima pereira,Química,Ativo
+P009,Caio Teixeira Araújo,caio.araujo815@cursoficticio.com.br,Química,Química; Redação; Matemática,2023-03-11,Ativo,Centro,,sem observações,caio teixeira araújo,Química,Ativo
+P010,Olívia Moura Souza,olivia.souza147@cursoficticio.com.br,Biologia,Biologia,01/08/2015,Ativo,Sul,24.0,coordena simulados,olívia moura souza,Biologia,Ativo
+P011,Alice Martins Rodrigues,alice.rodrigues428@cursoficticio.com.br,Biologia,Biologia; Matemática; Sociologia,2021-06-22,Ativo,Sul,16.0,,alice martins rodrigues,Biologia,Ativo
+P012,Sofia Carvalho Ribeiro,sofia.ribeiro477@cursoficticio.com.br,Biologia,Biologia; Geografia,2020-07-15,Ativo,Online,20.0,atua também online,sofia carvalho ribeiro,Biologia,Ativo
+P013,Pedro Pereira Moura,pedro.moura388@cursoficticio.com.br,Biologia,Biologia,2020-07-05,Ativo,Sul,40.0,sem observações,pedro pereira moura,Biologia,Ativo
+P014,João Lima Araújo,joao.araujo380@cursoficticio.com.br,História,História; Inglês,2017-09-23,Ativo,Centro,40.0,coordena simulados,joão lima araújo,História,Ativo
+P015,Beatriz Souza Rocha,beatriz.rocha89@cursoficticio.com.br,História,Historia; Matemática,2018-05-24,Ativo,Sul,40.0,,beatriz souza rocha,História,Ativo
+P016,Heitor Teixeira Silva,heitor.silva578@cursoficticio.com.br,Geografia,Geografia; Biologia,2021-12-14,Ativo,Online,20.0,coordena simulados,heitor teixeira silva,Geografia,Ativo
+P017,Tatiane Costa Barbosa,tatiane.barbosa1@cursoficticio.com.br,Geografia,Geografia,2024-01-25,Ativo,Online,12.0,atua também online,tatiane costa barbosa,Geografia,Ativo
+P018,Gustavo Santos Gomes,gustavo.gomes505@cursoficticio.com.br,Geografia,Geografia,2016-07-15,Ativo,Online,20.0,substituto eventual,gustavo santos gomes,Geografia,Ativo
+P019,Helena Almeida Araújo,helena.araujo389@cursoficticio.com.br,Português,Português; Física,2024-06-14,Ativo,Centro,24.0,coordena simulados,helena almeida araújo,Português,Ativo
+P020,Maria Teixeira Oliveira,maria.oliveira619@cursoficticio.com.br,Português,Português,2016-02-19,Ativo,Centro,24.0,atua também online,maria teixeira oliveira,Português,Ativo
+P021,Diego Correia Ribeiro,diego.ribeiro672@cursoficticio.com.br,PORTUGUÊS,Português; FILOSOFIA; Matemática,2019-05-23,ATIVO,Online,10.0,substituto eventual,diego correia ribeiro,Português,Ativo
+P022,Luísa Moreira Cardoso,luisa.cardoso603@cursoficticio.com.br,Redação,Redação; Sociologia; Física,2018-12-03,Ativo,Sul,16.0,coordena simulados,luísa moreira cardoso,Redação,Ativo
+P023,Valentina Cavalcanti Cavalcanti,valentina.cavalcanti715@cursoficticio.com.br,Redação,Redação; FÍSICA; Matemática,2023-06-05,Ativo,Centro,24.0,,valentina cavalcanti cavalcanti,Redação,Ativo
+P024,LUÍSA SANTOS OLIVEIRA,luisa.oliveira636@cursoficticio.com.br,Inglês,Inglês; Português,2024-03-19,Inativo,Sul,12.0,atua também online,luísa santos oliveira,Inglês,Inativo
+P025,Rafael Ribeiro Souza,rafael.souza226@cursoficticio.com.br,Inglês,Inglês,2019-02-03,Ativo,Sul,40.0,substituto eventual,rafael ribeiro souza,Inglês,Ativo
+P026,Sofia Ribeiro Rodrigues,sofia.rodrigues919@cursoficticio.com.br,Ingles,Inglês,2021-09-01,Ativo,Online,40.0,,sofia ribeiro rodrigues,Inglês,Ativo
+P027,Bruno Souza Melo,bruno.melo369@cursoficticio.com.br,Inglês,Inglês; História,2017-12-05,Ativo,Aldeota,12.0,substituto eventual,bruno souza melo,Inglês,Ativo
+P028,Karina Araújo Nascimento,karina.nascimento862@cursoficticio.com.br,Filosofia,Filosofia,2021-05-25,Ativo,Aldeota,24.0,sem observações,karina araújo nascimento,Filosofia,Ativo
+P029,Gustavo Costa Araújo,gustavo.araujo266@cursoficticio.com.br,Filosofia,Filosofia; Matemática,2020-01-23,Ativo,Aldeota,24.0,,gustavo costa araújo,Filosofia,Ativo
+P030,Mariana Teixeira Carvalho,mariana.carvalho91@cursoficticio.com.br,Filosofia,Filosofia; Português; Matemática,2022-02-23,Ativo,Online,40.0,atua também online,mariana teixeira carvalho,Filosofia,Ativo
+P031,Rafaela Teixeira Teixeira,,Sociologia,Sociologia; Português; Química,2023-01-14,Ativo,Online,30.0,coordena simulados,rafaela teixeira teixeira,Sociologia,Ativo
+P032,Diego Lima Nascimento,diego.nascimento311@cursoficticio.com.br,Sociologia,Sociologia; Geografia; Inglês,2024-01-09,Inativo,Online,,sem observações,diego lima nascimento,Sociologia,Inativo
+P033,Rafaela Cavalcanti Martins,rafaela.martins245@cursoficticio.com.br,Sociologia,Sociologia; Redação; Filosofia,2017-04-16,Ativo,Centro,30.0,,rafaela cavalcanti martins,Sociologia,Ativo
+P034,Victor Melo Araújo,victor.araujo97@cursoficticio.com.br,Sociologia,Sociologia; Matemática,2017-04-19,Ativo,Online,40.0,coordena simulados,victor melo araújo,Sociologia,Ativo
